@@ -1,0 +1,13 @@
+{
+  "name": "wispr-clone",
+  "version": "1.0.0",
+  "description": "Local speech-to-text overlay for macOS using faster-whisper",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "dependencies": {
+    "electron": "^29.0.0",
+    "node-record-lpcm16": "^1.0.1"
+  }
+}

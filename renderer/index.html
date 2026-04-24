@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wispr</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="pill">
+
+    <!-- Icon area: one child visible at a time, driven by pill's CSS class -->
+    <div id="icon">
+      <div id="mic-dot"></div>
+
+      <div id="spinner">
+        <div class="spin-track"></div>
+      </div>
+
+      <svg id="check-icon" viewBox="0 0 18 18" width="16" height="16" fill="none">
+        <path d="M3.5 9.5 L7.5 13.5 L14.5 5.5"
+              stroke="#34c759" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+
+      <svg id="error-icon" viewBox="0 0 18 18" width="16" height="16" fill="none">
+        <circle cx="9" cy="9" r="7" stroke="#ff3b30" stroke-width="1.5"/>
+        <path d="M9 5.5v4M9 12v.5"
+              stroke="#ff3b30" stroke-width="1.5"
+              stroke-linecap="round"/>
+      </svg>
+    </div>
+
+    <!-- Main text label -->
+    <div id="label-wrap">
+      <span id="label"></span>
+    </div>
+
+    <!-- Mode toggle: auto / code / prose -->
+    <button id="mode-badge" title="Click to cycle: auto → code → prose → auto">auto</button>
+
+    <!-- Right-side meta: timer / WPM -->
+    <div id="meta">
+      <span id="meta-text"></span>
+    </div>
+
+  </div>
+  <script src="renderer.js"></script>
+</body>
+</html>
